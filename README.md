@@ -6,12 +6,12 @@ A multiplayer Blackjack (21) desktop game developed in Java using Swing.
 - Classic Blackjack rules
 - 2–4 players
 - Automatic dealer
-- Graphical user interface (in development)
+- Custom graphical user interface (in development)
 - LAN multiplayer (planned)
 
 ## Technologies
 - Java 21
-- Java Swing
+- Java Swing (work in progress)
 - TCP Sockets (planned)
 
 ## Running the Project
