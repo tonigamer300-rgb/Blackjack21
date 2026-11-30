@@ -1,7 +1,11 @@
 import java.util.Scanner;
+import javax.swing.JFrame;
+import javax.swing.JLabel;
+import java.awt.FlowLayout;
 
 public class Main {
     public static void main (String[] args) {
+        
         Scanner scanner = new Scanner(System.in);
 
         Game game = new Game();
@@ -78,6 +82,31 @@ public class Main {
 
         scanner.close();
 
+
+
+
+        //GUI TEST
+        JFrame frame = new JFrame("Blackjack21 - Card Test");
+
+        frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        frame.setLayout(new FlowLayout());
+
+        Card card = new Card(Card.Suit.Hearts, Card.Rank.Ace);
+
+        JLabel cardLabel = new JLabel(
+            CardImageLoader.load(card, 100, 140)
+        );
+
+        JLabel backLabel = new JLabel(
+            CardImageLoader.loadBack(100, 140)
+        );
+
+        frame.add(cardLabel);
+        frame.add(backLabel);
+
+        frame.pack();
+        frame.setLocationRelativeTo(null);
+        frame.setVisible(true);
     }
     
 }
