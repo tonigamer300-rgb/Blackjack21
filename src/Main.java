@@ -1,11 +1,13 @@
 import java.util.Scanner;
 import javax.swing.JFrame;
 import javax.swing.JLabel;
-import java.awt.FlowLayout;
+import java.awt.FlowLayout
+import javax.swing.SwingUtilities;
 
 public class Main {
     public static void main (String[] args) {
         
+        /*
         Scanner scanner = new Scanner(System.in);
 
         Game game = new Game();
@@ -107,6 +109,12 @@ public class Main {
         frame.pack();
         frame.setLocationRelativeTo(null);
         frame.setVisible(true);
+        */
+
+        SwingUtilities.invokeLater(() -> {
+            GameWindow window = new GameWindow();
+            window.setVisible(true);
+        });
     }
     
 }
