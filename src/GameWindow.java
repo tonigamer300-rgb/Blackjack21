@@ -27,8 +27,8 @@ public class GameWindow extends JFrame {
         game.addPlayer(new Player("1", "Player 1"));
         game.addPlayer(new Player("2", "Player 2"));
 
-        dealerCards = new JPanel(new FlowLayout.CENTER, 10, 10);
-        playerCards = new JPanel(new FlowLayout.CENTER, 10, 10);
+        dealerCards = new JPanel(new FlowLayout(FlowLayout.CENTER, 10, 10));
+        playerCards = new JPanel(new FlowLayout(FlowLayout.CENTER, 10, 10));
 
         dealerTotal = new JLabel("Dealer");
         playerTotal = new JLabel("Player");

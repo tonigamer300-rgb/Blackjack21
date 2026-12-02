@@ -1,7 +1,7 @@
 import java.util.Scanner;
 import javax.swing.JFrame;
 import javax.swing.JLabel;
-import java.awt.FlowLayout
+import java.awt.FlowLayout;
 import javax.swing.SwingUtilities;
 
 public class Main {
