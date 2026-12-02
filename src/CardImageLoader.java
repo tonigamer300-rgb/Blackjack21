@@ -21,16 +21,27 @@ public class CardImageLoader {
     }
 
     private static String getFilename(Card card) {
-        String rank = card.getRank().name().toLowerCase();
+        String rank;
+
+        switch (card.getRank()) {
+            case Two: rank = "2"; break;
+            case Three: rank = "3"; break;
+            case Four: rank = "4"; break;
+            case Five: rank = "5"; break;
+            case Six: rank = "6"; break;
+            case Seven: rank = "7"; break;
+            case Eight: rank = "8"; break;
+            case Nine: rank = "9"; break;
+            case Ten: rank = "10"; break;
+            case Jack: rank = "jack"; break;
+            case Queen: rank = "queen"; break;
+            case King: rank = "king"; break;
+            case Ace: rank = "ace"; break;
+            default:
+                throw new IllegalArgumentException("Unknown card rank");
+        }
+
         String suit = card.getSuit().name().toLowerCase();
-
-        if (rank.equals("jack") || rank.equals("queen") || rank.equals("king")) {
-            return rank + "_of_" + suit + ".png";
-        }
-
-        if (rank.equals("ace")) {
-            return "ace_of_" + suit + ".png";
-        }
 
         return rank + "_of_" + suit + ".png";
     }
